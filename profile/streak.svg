@@ -52,7 +52,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(200, 165)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#94a3b8' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 1; opacity: 1;'>
-                        Jan 12, 2025 - Dec 27
+                        <tspan x='0' dy='0'>Jan 12, 2025</tspan><tspan x='0' dy='16'>- Dec 27, 2026</tspan>
                     </text>
                 </g>
 
@@ -92,7 +92,7 @@
                 <!-- Longest Streak range -->
                 <g transform='translate(333.33333333333, 134)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#94a3b8' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 1; opacity: 1;'>
-                        Jan 12, 2025 - Dec 27
+                        <tspan x='0' dy='0'>Jan 12, 2025</tspan><tspan x='0' dy='16'>- Dec 27, 2026</tspan>
                     </text>
                 </g>
             </g>
